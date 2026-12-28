@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.swapanbd99.twa",
+        "sha256_cert_fingerprints": ["D1:E6:23:F8:1D:39:B9:85:67:FA:1C:08:BB:49:8B:18:48:AD:5B:3E:02:F0:0C:46:DF:ED:EB:B1:2B:98:DF:78"]
+      }
+    }]
